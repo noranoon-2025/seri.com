@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Sariputra Education & Research Initiative (SERI)</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans",Arial;safe-area-inset:10px;margin:0;background:#fbfbfd;color:#111}
+    .wrap{max-width:760px;margin:6vh auto;padding:28px;border-radius:12px;box-shadow:0 6px 22px rgba(18,18,18,0.06);background:#fff}
+    h1{margin:0 0 8px;font-size:28px;color:#5a2b7e}
+    p.lead{margin:0 0 18px;color:#333;font-size:16px;line-height:1.5}
+    .cta{display:inline-block;padding:12px 18px;border-radius:8px;background:#5a2b7e;color:#fff;text-decoration:none;font-weight:600}
+    .sub{margin-top:14px;color:#666;font-size:14px}
+    footer{margin-top:28px;color:#8a8a8a;font-size:13px}
+    .box{margin:18px 0;padding:14px;border-radius:10px;background:#f6f1fb;border:1px solid #efe6fb}
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <h1>Sariputra Education & Research Initiative (SERI)</h1>
+    <p class="lead">Wisdom in action for education and justice. We partner with educators, learners, and communities to research, design, and share open solutions for learning in crisis.</p>
+
+    <div class="box">
+      <strong>🚪 Join us in opening doors to the future!</strong>
+      <p class="sub">Every act of learning opens a new horizon of hope and justice for the future.</p>
+    </div>
+
+    <p><a class="cta" href="https://your-typeform-link.example" target="_blank" rel="noopener">Join / Sign up</a></p>
+
+    <footer>
+      <div>Contact: <a href="mailto:contact@yourdomain.com">contact@yourdomain.com</a></div>
+      <div style="margin-top:8px">© <span id="year"></span> Sariputra Education & Research Initiative (SERI)</div>
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
